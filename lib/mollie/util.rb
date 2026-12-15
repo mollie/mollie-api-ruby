@@ -22,7 +22,13 @@ module Mollie
       :billing_address,
       "billing_address",
       :shipping_address,
-      "shipping_address"
+      "shipping_address",
+      :payment,
+      "payment",
+      :routing,
+      "routing",
+      :destination,
+      "destination"
     ].freeze
 
     def camelize_keys(object)
